@@ -1,0 +1,32 @@
+<Window x:Class="MovieLibrary.EditMovieWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование фильма" Height="310" Width="390"
+        ResizeMode="NoResize" WindowStartupLocation="CenterOwner">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Редактирование фильма" FontSize="20" FontWeight="Bold"
+                   Margin="0,0,0,16"/>
+        <StackPanel Grid.Row="1" Margin="0,0,0,10">
+            <TextBlock Text="Название фильма"/>
+            <TextBox x:Name="TitleTextBox" Height="27"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Margin="0,0,0,10">
+            <TextBlock Text="Режиссёр"/>
+            <TextBox x:Name="DirectorTextBox" Height="27"/>
+            <TextBlock Text="Год выпуска" Margin="0,8,0,0"/>
+            <TextBox x:Name="YearTextBox" Height="27"/>
+        </StackPanel>
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Сохранить" Width="95" Height="32" Margin="0,0,8,0"
+                    Click="SaveButton_Click" Background="#3478B8" Foreground="White"/>
+            <Button Content="Отмена" Width="85" Height="32" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
